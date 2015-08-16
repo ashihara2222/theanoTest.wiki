@@ -7,6 +7,8 @@
 ・GPUの確認（PCI接続デバイスからnVidia制GPUを検索）　lspci | grep -i nVidia 
 
 # cudaをインストール
+・Developer Drivers for Linux (270.41.19)をインストールする。
+
 ・該当OSに対応するCUDAツールキットのインストール https://developer.nvidia.com/cuda-downloads
 
 ・対応カーネルをオプションに設定し、shコマンドでrunファイルを実行 今環境の例：sudo sh devdriver_4.0_linux_32_270.41.19.run --kernel-source-path=/usr/src/kernels/2.6.32-573.1.1.el6.i686 --kernel-name='2.6.32-573.1.1.el6.i686' 
