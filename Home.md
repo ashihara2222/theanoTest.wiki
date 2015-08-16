@@ -22,15 +22,15 @@
 
 ・pycudaディレクトリ内でconfigure.pyを実行し、make、make installする。このとき、bashrcなどにパスを通しておく。
 
-CUDA_ROOT=/usr/local/cuda
+`CUDA_ROOT=/usr/local/cuda`
 
-PATH=$PATH:/usr/local/cuda/bin
+`PATH=$PATH:/usr/local/cuda/bin`
 
-LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64:/usr/local/cuda/lib
+`LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64:/usr/local/cuda/lib`
 
-CPATH=$CPATH:/usr/local/cuda/include
+`CPATH=$CPATH:/usr/local/cuda/include`
 
-CUDA_INC_DIR=/usr/local/cuda/bin:$CUDA_INC_DIR
+`CUDA_INC_DIR=/usr/local/cuda/bin:$CUDA_INC_DIR`
 
 ・pycuda/test/test_driver.pyを実行。
 
