@@ -40,4 +40,4 @@
 ✕ImportError: cannot import name intern→sudo dpkg -i python-six_1.9.0-1_all.deb（https://launchpad.net/ubuntu/+source/sixからダウンロードすること）
 
 ・import関係ノエラーは消えた。次に実行後、ExecError: error invoking 'nvcc --cubin -arch sm_30 -I/usr/local/lib/python2.7/dist-packages/pycuda-2015.1.3-py2.7-linux-x86_64.egg/pycuda/cuda kernel.cu': [Errno 2] No such file or directory
-が出現する。
+が出現する。→新規に作ったサーバーなのでbinにパス通すの忘れてた。PATH=$PATH:/usr/local/binを~/.profileに追加
