@@ -20,7 +20,8 @@
 # pycudaのインストール
 ・pycudaを落とす　git clone --recursive http://git.tiker.net/trees/pycuda.git
 
-・pycudaディレクトリ内でconfigure.pyを実行し、make、make installする。このとき、bashrcなどにパスを通しておく。
+・pycudaディレクトリ内でconfigure.pyを実行し、make、make installする。このとき、~/.profileにパスを通しておく。
+実際にあるディレクトリはcuda-7.0だが、シンボリックリンクがcudaにはられているためOK
 
 `CUDA_ROOT=/usr/local/cuda`
 
