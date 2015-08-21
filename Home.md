@@ -2,9 +2,7 @@
 # Theano インストール in Ubuntu
 最初の作業
 
-・OSバージョン確認　cat /etc/redhat-release　→
-
-・GPUの確認（PCI接続デバイスからnVidia制GPUを検索）　lspci | grep -i nVidia 
+・GPUの確認（PCI接続デバイスからnVidiaのGPUを検索）　lspci | grep -i nVidia 
 
 # cudaをインストール
 (7.0の場合は必要ない）Developer Drivers for Linux (270.41.19)をインストールする。
