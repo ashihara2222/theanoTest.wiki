@@ -1,8 +1,8 @@
 メモ：
-# Theano インストール in CentOS
+# Theano インストール in Ubuntu
 最初の作業
 
-・OSバージョン確認　cat /etc/redhat-release　→CentOS6.4
+・OSバージョン確認　cat /etc/redhat-release　→
 
 ・GPUの確認（PCI接続デバイスからnVidia制GPUを検索）　lspci | grep -i nVidia 
 
@@ -34,4 +34,4 @@
 
 ・pycuda/test/test_driver.pyを実行。
 
-・ここまでやってno CUDA-capable device is detectedが出る。対応GPUを購入する必要がある。
+✕ImportError: libcurand.so.7.0: cannot open shared object file: No such file or directory→sudo ldconfig /usr/local/cuda/lib64
